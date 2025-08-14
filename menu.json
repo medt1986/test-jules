@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Margherita",
+    "description": "Sauce tomate, mozzarella, basilic frais",
+    "price": 12.5,
+    "category": "Plats Principaux"
+  },
+  {
+    "id": 2,
+    "name": "Spaghetti Carbonara",
+    "description": "P\u00e2tes, \u0153ufs, pecorino, guanciale, poivre noir",
+    "price": 14.0,
+    "category": "Plats Principaux"
+  },
+  {
+    "id": 3,
+    "name": "Tiramisu",
+    "description": "Dessert classique au caf\u00e9 et mascarpone",
+    "price": 7.5,
+    "category": "Desserts"
+  },
+  {
+    "name": "Salade C\u00e9sar",
+    "description": "Laitue romaine, cro\u00fbtons, parmesan et sauce C\u00e9sar",
+    "price": 11.5,
+    "category": "Entr\u00e9es",
+    "id": 4
+  },
+  {
+    "name": "Salade C\u00e9sar",
+    "description": "Laitue romaine, cro\u00fbtons, parmesan et sauce C\u00e9sar",
+    "price": 11.5,
+    "category": "Entr\u00e9es",
+    "id": 5
+  }
+]
